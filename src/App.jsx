@@ -1,64 +1,57 @@
 import './App.css';
-import Sol from './assets/components/Sol';
-import Mercurio from './assets/components/Mercurio';
-import Venus from './assets/components/Venus';
-import Terra from './assets/components/Terra';
-import Marte from './assets/components/Marte';
-import Jupiter from './assets/components/Jupiter';
-import Saturno from './assets/components/Saturno';
-import Urano from './assets/components/Urano';
-import Netuno from './assets/components/Netuno';
+import Sol, { Mercurio } from './assets/components/Sol';
+import Venus, { Terra } from './assets/components/Venus';
+import Marte, { Jupiter } from './assets/components/Marte';
+import Sartuno, { Urano, Netuno } from './assets/components/Saturno';
 
+
+
+
+ 
 
 function App() {
-  
-
   return (
 
     <div className='App'>
 
-      <h1>Sistema Solar </h1>
-      <p>Exemplo prático do uso de componentes: </p> 
+      <h1>Sistema Solar</h1>
+      <p>Exemplo prático do uso de componentes:</p>
 
-      <br/> 
-      
-      <Sol/>
 
-      <br/>
 
-      <Mercurio/>
+      <Sol />
 
-      <br/>
 
-      <Venus/>
+      <Mercurio />
 
-      <br/>
+      <Venus />
 
-      <Terra/>
+      <Terra />
 
-      <br/>
+      <Marte />
 
-      <Marte/>
+      <Jupiter />
 
-      <br/>
+      <Sartuno />
 
-      <Jupiter/>
+      <Urano />
 
-      <br/>
+      <Netuno />
 
-      <Saturno/>
 
-      <br/>
 
-      <Urano/>
 
-      <br/>
 
-      <Netuno/>
+
+
 
     </div>
-    
-  )
+
+
+
+
+
+  );
 }
 
-export default App
+export default App;
